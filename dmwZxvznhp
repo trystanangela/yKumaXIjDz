@@ -1,0 +1,12 @@
+```python
+import random
+
+options = ['A', 'B', 'C', 'D']
+answers = []
+
+for i in range(10):
+    answer = random.choice(options)
+    answers.append(answer)
+
+print("Answers:", answers)
+```
